@@ -57,7 +57,15 @@ module.exports = {
 
             },
           },
-          'rtlcss-loader',
+          "css-loader",
+          {
+            loader: "postcss-loader",
+            options: {
+              postcssOptions: {
+                plugins: [require("rtlcss")],
+              },
+            },
+          },
           'sass-loader'
 
         ]
